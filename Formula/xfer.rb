@@ -1,20 +1,20 @@
 class Xfer < Formula
   desc "Secure file and directory transfer over a direct TCP connection"
   homepage "https://github.com/cdenihan/XFER"
-  url "https://github.com/cdenihan/XFER/releases/download/v2.0.1/VERSION"
-  sha256 "fe840f52fb5578d3f77eb497115eb02c6036601c3a53e60df7995c7276baa77a"
+  url "https://github.com/cdenihan/XFER/releases/download/v2.0.2/VERSION"
+  sha256 "b4b16faea52dc04ccfe32f7b342094855923ebf599a3cac1940470a2d6d7c261"
 
   depends_on :macos
 
   resource "binary" do
     on_arm do
-      url "https://github.com/cdenihan/XFER/releases/download/v2.0.1/xfer-2.0.1-aarch64-macos.tar.gz"
-      sha256 "509e2bb8749d49f2b5c48e4b76533d2368dfd05d41bfdc4cb260f18d9aa6cea5"
+      url "https://github.com/cdenihan/XFER/releases/download/v2.0.2/xfer-2.0.2-aarch64-macos.tar.gz"
+      sha256 "b328d40800f9b09a784c3397d20733fc38ea19ea16520f04aa1aea938345fe96"
     end
 
     on_intel do
-      url "https://github.com/cdenihan/XFER/releases/download/v2.0.1/xfer-2.0.1-x86_64-macos.tar.gz"
-      sha256 "e4b6ba2f2ec61c1f7a931c271b01e160ffbfe8e171897308504c335856012f51"
+      url "https://github.com/cdenihan/XFER/releases/download/v2.0.2/xfer-2.0.2-x86_64-macos.tar.gz"
+      sha256 "95058a91b25384aa751f8a5a36b27860ba877559f9ffcf24ab2a95053655cb7d"
     end
   end
 
