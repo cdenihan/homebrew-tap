@@ -2,6 +2,19 @@
 
 Custom Homebrew packages for cdenihan.
 
+## VMware to UTM
+
+Import a powered-off VMware Linux VM into UTM on Apple Silicon with [vmware-to-utm](https://github.com/GreatMillsHighSchool/cyberpatriot-vmware-to-utm).
+
+```sh
+brew install cdenihan/tap/vmware-to-utm
+vmware-to-utm doctor
+vmware-to-utm inspect ~/Downloads/Mint
+vmware-to-utm migrate ~/Downloads/Mint
+```
+
+The formula builds with Swift 6 on macOS 14 or later and installs QEMU. Install UTM 5.0.9 or later separately for full imports. New VMs get 8 GiB of memory, four CPU cores and the GPU-accelerated `virtio-vga-gl` display. Use `--convert-only` to convert and verify disks without UTM.
+
 ## Zen C
 
 Install the portable compiler published by [Zen C](https://www.zenc-lang.org/):
