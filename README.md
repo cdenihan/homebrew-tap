@@ -4,7 +4,7 @@ Custom Homebrew packages for cdenihan.
 
 ## VMware to UTM
 
-Import a powered-off VMware Linux VM into UTM on Apple Silicon with [vmware-to-utm](https://github.com/GreatMillsHighSchool/cyberpatriot-vmware-to-utm).
+Import a powered-off VMware Linux VM into UTM on Apple Silicon with [vmware-to-utm](https://github.com/GreatMillsHighSchool/CyberPatriot-VMware-To-UTM).
 
 ```sh
 brew install cdenihan/tap/vmware-to-utm

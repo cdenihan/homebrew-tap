@@ -1,8 +1,8 @@
 class VmwareToUtm < Formula
   desc "Import VMware Linux virtual machines into UTM on Apple Silicon"
-  homepage "https://github.com/GreatMillsHighSchool/cyberpatriot-vmware-to-utm"
-  url "https://github.com/GreatMillsHighSchool/cyberpatriot-vmware-to-utm/archive/refs/tags/v4.0.0.tar.gz"
-  sha256 "07fee550d50e84056e6316b0169e6c0c7c47087625422a2a4e6b6d5471196bbd"
+  homepage "https://github.com/GreatMillsHighSchool/CyberPatriot-VMware-To-UTM"
+  url "https://github.com/GreatMillsHighSchool/CyberPatriot-VMware-To-UTM/archive/refs/tags/v4.0.1.tar.gz"
+  sha256 "a8cff78bf6f83db4d30aa3bc58a93a6447ab9d49f75c34332c68862ab441bb5e"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
